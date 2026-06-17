@@ -8,7 +8,7 @@ function About() {
 
       <div className="page">
 
-        <h1>About Our Company</h1>
+        <h1>About Our Company Name</h1>
 
         <p className="about-text">
           We are a modern real estate company dedicated to helping people find not just houses,
