@@ -1,0 +1,372 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#21467f;
+}
+
+/* NAVBAR */
+
+.navbar{
+  width:90%;
+  margin:30px auto 0;
+  background:rgb(238, 239, 240);
+  padding:25px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:#21467f;
+}
+
+.navbar ul{
+  display:flex;
+  gap:40px;
+  list-style:none;
+}
+
+.navbar a{
+  text-decoration:none;
+  color:#0b3997;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.navbar a:hover{
+  color:#ff9800;
+}
+
+/* HOME */
+
+.hero{
+  width:90%;
+  margin:auto;
+  background:rgb(6, 39, 109);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:50px;
+  min-height:80vh;
+
+  background-image: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.left{
+  width:45%;
+}
+
+.left h3{
+  color:#dbdce0;
+  margin-bottom:10px;
+}
+
+.left h1{
+  color:#08737c;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.left p{
+  line-height:1.8;
+  color:#c6c7ca;
+  margin-bottom:30px;
+}
+
+.left button{
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  background:#ececee;
+  color:rgb(26, 69, 241);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.left button:hover{
+  background:#909193;
+}
+
+.right{
+  width:50%;
+}
+
+.right img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+
+/* COMMON PAGE */
+
+.page{
+  width:90%;
+  margin:auto;
+  background:white;
+  min-height:80vh;
+  padding:50px;
+}
+
+.page h1{
+  color:#070808;
+  margin-bottom:20px;
+}
+
+/* ABOUT */
+
+.about-text{
+  margin-top:20px;
+  line-height:1.8;
+  color:#111010;
+}
+
+.about-cards{
+  display:flex;
+  gap:30px;
+  margin-top:40px;
+}
+
+.about-card{
+  flex:1;
+  background:#21467f;
+  color:white;
+  padding:30px;
+  text-align:center;
+  border-radius:10px;
+}
+
+.about-card h2{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.mission{
+  margin-top:50px;
+}
+
+.mission h2{
+  color:#111112;
+  margin-bottom:15px;
+}
+
+.mission p{
+  line-height:1.8;
+  color:#121212;
+}
+
+/* SERVICES PAGE BACKGROUND (ONLY ONCE) */
+
+.page:has(.services-container){
+  background-image: url("https://images.unsplash.com/photo-1497366216548-37526070297c");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* SERVICES */
+
+.services-container{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+  margin-top:40px;
+}
+
+.service-card{
+  background:#f8f8f8;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.service-card:hover{
+  transform:translateY(-5px);
+}
+
+.service-card h2{
+  color:#0a0a0a;
+  margin-bottom:15px;
+}
+
+.service-card p{
+  color:#121212;
+  line-height:1.6;
+}
+
+
+/* CONTACT */
+
+.contact-form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  width:400px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:12px;
+  border:1px solid #0f0e0e;
+  border-radius:6px;
+}
+
+.contact-form textarea{
+  resize:none;
+  height:120px;
+}
+
+.contact-form button{
+  background:#21467f;
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.contact-form button:hover{
+  background:#070a0d;
+}
+
+/* CONTACT PAGE UPGRADE */
+
+.contact-wrapper {
+  text-align: center;
+}
+
+.contact-subtitle {
+  color: #131111;
+  margin-bottom: 30px;
+}
+
+.contact-container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.contact-left img {
+  width: 400px;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.contact-right {
+  flex: 1;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #21467f;
+  color: white;
+  padding: 40px 20px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.footer-links a:hover{
+  color:#ff9800;
+}
+
+.copyright{
+  font-size:14px;
+  opacity:0.8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .navbar ul{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .left,
+  .right{
+    width:100%;
+  }
+
+  .left h1{
+    font-size:40px;
+  }
+
+  .about-cards{
+    flex-direction:column;
+  }
+
+  .services-container{
+    grid-template-columns:1fr;
+  }
+
+  .contact-form{
+    width:100%;
+  }
+}
+
+.contact-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.page:has(.about-text) {
+  background-image: url("https://images.unsplash.com/photo-1520607162513-77705c0f0d4a");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+ .contact-wrapper {
+  background-image: url("https://plus.unsplash.com/premium_photo-1661432432946-64cdda213bd1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29udGFjdCUyMHVzJTIwaW1nJTIwZm9yJTIwcmVhbGVzdGF0ZSUyMHdlYnNpdGV8ZW58MHx8MHx8fDA%3D");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
