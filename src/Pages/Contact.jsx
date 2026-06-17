@@ -8,6 +8,7 @@ function Contact() {
       <div className="page contact-wrapper">
 
         <h1>Contact Us</h1>
+        <h1>hellow</h1>
 
         <p className="contact-subtitle">
           We’d love to hear from you. Fill out the form below.
