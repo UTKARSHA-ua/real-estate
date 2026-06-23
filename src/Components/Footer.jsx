@@ -5,7 +5,8 @@ function Footer() {
       <div className="footer-content">
 
         <h3>Real Estate</h3>
-        <h1>hello..</h1>
+         <h1>helloS</h1>
+         <h2>bye</h2>
 
         <p>
           We help you find homes that match your lifestyle and budget.
